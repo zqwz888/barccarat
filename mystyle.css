@@ -1,0 +1,126 @@
+body{
+    background-color: darkslategray;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+}
+.cards, .banker, .player {
+    display: flex;
+    flex-direction: row;
+    gap:10px;
+}
+.banker{
+    padding: 10px;
+}
+.player{
+    padding: 10px;;
+}
+button {
+    font-size: 2rem;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 3px 3px;
+    cursor: pointer;
+
+
+
+}
+img {
+    width: 125px;
+    height: 181px;
+    box-shadow: 3px 3px;
+}
+h1{
+    font-size: 5rem;
+    text-shadow: 4px 4px whitesmoke;
+}
+h1, h2 {
+    color:darkorchid;
+    font-family: lobster;
+}
+h2{
+    text-align: center;
+    font-size: 4rem;
+}
+
+.rot270{
+    transform: rotate(270deg);
+    margin-right: 30px;
+}
+.rot90 {
+    transform: rotate(90deg);
+    margin-left: 30px;
+}
+
+.footer {
+    color: aliceblue;
+    margin-top: 20px;
+    text-align: center;
+}
+#banker3, #player3{
+    display: none;
+}
+
+
+@media (max-width: 600px) {
+    body{
+    background-color: lightsalmon;
+}
+    .banker{
+    padding: 4px;
+}
+.player{
+    padding: 4px;;
+}
+button {
+    font-size: 2rem;
+    margin: 3px;
+    padding: 5px;
+    border-radius: 8px;
+    box-shadow: 2px 2px;
+    cursor: pointer;
+
+
+
+}
+img {
+    width: 44px;
+    height: 63px;
+    box-shadow: 3px 3px;
+}
+h1{
+    font-size: 2rem;
+    text-shadow: 2px 2px whitesmoke;
+}
+h1, h2 {
+    color:darkorchid;
+    font-family: lobster;
+}
+h2{
+    text-align: center;
+    font-size: 2rem;
+}
+
+.rot270{
+    transform: rotate(270deg);
+    margin-right: 10px;
+}
+.rot90 {
+    transform: rotate(90deg);
+    margin-left: 10px;
+}
+
+.footer {
+    color: aliceblue;
+    margin-top: 10px;
+    text-align: center;
+}
+    
+    
+}
